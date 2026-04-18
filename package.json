@@ -1,0 +1,29 @@
+{
+    "name": "python-inline-eval",
+    "displayName": "Python Inline Eval",
+    "version": "1.0.0",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "activationEvents": [],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "extension.pythonEval",
+                "title": "Evaluate Python Expression"
+            }
+        ],
+        "keybindings": [
+            {
+                "command": "extension.pythonEval",
+                "key": "ctrl+shift+e",
+                "mac": "cmd+shift+e",
+                "when": "editorTextFocus"
+            }
+        ]
+    }
+}
