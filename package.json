@@ -2,6 +2,11 @@
     "name": "python-inline-eval",
     "displayName": "Python Inline Eval",
     "version": "1.0.0",
+    "publisher": "SandSnip3r",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/SandSnip3r/vscode-python-inline-eval"
+    },
     "engines": {
         "vscode": "^1.80.0"
     },
