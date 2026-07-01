@@ -8,6 +8,30 @@ Evaluate Python expressions directly within your editor and replace the selectio
 * **Native Multi-Cursor Support:** Select multiple independent equations across your file. The extension gathers all selections, evaluates them in a single, atomic Python execution (to minimize latency), and replaces each cursor's text concurrently.
 * **Math Ready:** The standard Python `math` module is implicitly imported (`from math import *`), so functions like `sin()`, `sqrt()`, and constants like `pi` are available right out of the box.
 
+## Installation
+
+This extension is not currently published in an extension marketplace, so install it by building a VSIX package from source. You will need Git, Node.js/npm, and Python 3.
+
+### Visual Studio Code
+
+Clone the repository, install Microsoft's VSIX packaging tool, build the package, and install it with the VS Code command-line interface:
+
+```sh
+git clone https://github.com/SandSnip3r/vscode-python-inline-eval.git
+cd vscode-python-inline-eval
+npm install --global @vscode/vsce
+vsce package
+code --install-extension ./python-inline-eval-1.0.0.vsix
+```
+
+If the extension version has changed, use the `.vsix` filename printed by `vsce package` in the final command.
+
+You can also install the generated package from the VS Code interface: open the Extensions view, open its **More Actions (`...`)** menu, select **Install from VSIX...**, and choose the generated `.vsix` file.
+
+### Other VS Code-based editors
+
+Many VS Code-based editors can install a local `.vsix` file. Build the package with the same steps above, then look for an **Install from VSIX...** action in that editor's Extensions view. If the editor provides a compatible command-line interface, you can instead replace `code` in the install command with that editor's launcher. Exact support and menu names vary by editor; this extension requires VS Code API version 1.80 or newer.
+
 ## Usage
 
 1. Highlight one or more valid Python expressions in your editor.
